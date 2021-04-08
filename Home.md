@@ -2,7 +2,7 @@ Welcome to the P-O-Fit wiki!
 
 ## Poster
 
-##References
+## References
 
 ## Authors
 * Carolina Cardozo Jacquet
