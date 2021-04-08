@@ -9,4 +9,4 @@ Welcome to the P-O-Fit wiki!
 * Gin Meizys
 * Britney Vaing
 * Virginia Choi
-* Michelle Gelfand
+* [Michelle Gelfand](https://www.michelegelfand.com)
